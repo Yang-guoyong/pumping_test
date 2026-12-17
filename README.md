@@ -1,7 +1,4 @@
-# Pumping Test ![访问](https://visitor-badge.laobi.icu/badge?page_id=Yang-guoyong.pumping_test&left_text=页面访问量&radius=5)
-
-![访问量](https://hits.sh/github.com/Yang-guoyong/pumping_test.svg?label=访问量&style=for-the-badge)
-![访问量](https://visitor-badge.laobi.icu/badge?page_id=Yang-guoyong.pumping_test&left_text=访问量&radius=5&height=26)
+# Pumping Test ![访问量](https://hits.sh/github.com/Yang-guoyong/pumping_test.svg?label=访问量&labelColor=#f1f5f9&color=#2563eb&style=for-the-badge)
 
 This program is applicable for parameter determination using single-well observation data from pumping tests.
 
