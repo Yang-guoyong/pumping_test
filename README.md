@@ -1,7 +1,6 @@
 ## 📊 访问统计
-<!-- 个人主页访问徽章 -->
 
-## 📈 统计
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=yanggy1010.profile&left_color=238636&right_color=2ea043)
 
 # Pumping Test
 This program is applicable for parameter determination using single-well observation data from pumping tests.
