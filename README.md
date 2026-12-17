@@ -1,4 +1,5 @@
-# Pumping Test ![访问量](https://hits.sh/github.com/Yang-guoyong/pumping_test.svg?label=访问量&labelColor=#f1f5f9&color=#2563eb&style=for-the-badge)
+# Pumping Test ![浏览量](https://hits.sh/github.com/Yang-guoyong/pumping_test.svg?label=浏览量&labelColor=#f1f5f9&color=#2563eb&style=for-the-badge)
+
 
 This program is applicable for parameter determination using single-well observation data from pumping tests.
 
