@@ -1,6 +1,4 @@
-https://visitor-badge.laobi.icu/badge?page_id=Yang-guoyong.pumping_test
-
-# Pumping Test
+# Pumping Test ![visitor badge](https://visitor-badge.glitch.me/badge?page_id=Yang-guoyong.pumping_test)
 This program is applicable for parameter determination using single-well observation data from pumping tests.
 
 ![Pumping Test](./images/tools-800x600.jpg)
